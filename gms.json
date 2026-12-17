@@ -1,0 +1,15 @@
+{
+  "id": "flux-3-image-klein",
+  "modalities": {"in": ["text"], "out": ["image"]},
+  "capabilities": ["wait", "sse"],
+  "tasks": {
+    "text_to_image": {
+      "inputs": {"prompt": {"type": "text", "required": true}},
+      "parameters": {
+        "seed": {"type": "integer"},
+        "steps": {"type": "integer", "default": 16, "min": 1, "max": 16}
+      },
+      "outputs": {"image": {"type": "image"}}
+    }
+  }
+}
